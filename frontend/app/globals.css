@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+/* ============================= */
+/* 🌙 THEME BASE */
+/* ============================= */
+
+body {
+  background-color: #0B0F19;
+  color: #e5e7eb;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ============================= */
+/* 🎨 CUSTOM UTILITIES */
+/* ============================= */
+
+/* 🔥 Gradient Fix (Tailwind v4 safe) */
+.bg-gradient-primary {
+  background: linear-gradient(to right, #6366f1, #a855f7);
+}
+
+/* Alternative gradients for future use */
+.bg-gradient-success {
+  background: linear-gradient(to right, #22c55e, #16a34a);
+}
+
+.bg-gradient-warning {
+  background: linear-gradient(to right, #eab308, #f97316);
+}
+
+.bg-gradient-danger {
+  background: linear-gradient(to right, #ef4444, #dc2626);
+}
+
+/* ============================= */
+/* 🧠 CARD STYLES (REUSABLE) */
+/* ============================= */
+
+.card {
+  background-color: #111827;
+  border: 1px solid #374151;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+}
+
+/* Hover effect for cards */
+.card-hover {
+  transition: all 0.2s ease;
+}
+
+.card-hover:hover {
+  border-color: #6366f1;
+  transform: scale(1.02);
+}
+
+/* ============================= */
+/* ✨ BADGES */
+/* ============================= */
+
+.badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.badge-green {
+  background-color: #16a34a;
+}
+
+.badge-yellow {
+  background-color: #eab308;
+}
+
+.badge-red {
+  background-color: #dc2626;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+  transform: scale(1.02);
+}
+
+/* ============================= */
+/* 📊 SCROLLBAR */
+/* ============================= */
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #374151;
+  border-radius: 10px;
+}
+
+/* ============================= */
+/* 🔥 SMOOTH UI */
+/* ============================= */
+
+* {
+  scroll-behavior: smooth;
+}

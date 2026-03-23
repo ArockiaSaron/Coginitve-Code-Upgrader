@@ -82,13 +82,20 @@ npm start
 
 ## 📸 Screenshots
 
-```markdown
+### Landing Page
 ![Landing](images/landing.png)
+
+### Dashboard
 ![Dashboard](images/dashboard.png)
+
+### Analysis
 ![Analysis](images/analysis.png)
-![upgrade](images/upgrade.png)
+
+### Upgrade
+![Upgrade](images/upgrade.png)
+
+### Report
 ![Report](images/report.png)
-```
 
 ---
 
